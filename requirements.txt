@@ -1,0 +1,4 @@
+readanydoc[engine]>=0.4.11
+pypdfium2
+pillow
+pydantic>=2

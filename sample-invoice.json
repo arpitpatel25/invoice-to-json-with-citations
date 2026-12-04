@@ -1,0 +1,395 @@
+{
+  "data": {
+    "vendor": "Northwind Print Supply",
+    "customer": "Juniper Bakery LLC",
+    "invoice_number": "INV-2041",
+    "invoice_date": "2026-03-01",
+    "due_date": "2026-03-31",
+    "currency": "USD",
+    "line_items": [
+      {
+        "description": "A4 paper, 80 gsm, box of 5 reams",
+        "quantity": 12.0,
+        "unit_price": 38.5,
+        "amount": 462.0
+      },
+      {
+        "description": "Toner cartridge, black, TN-760",
+        "quantity": 4.0,
+        "unit_price": 74.25,
+        "amount": 297.0
+      },
+      {
+        "description": "Thermal labels 4x6, roll of 500",
+        "quantity": 20.0,
+        "unit_price": 11.9,
+        "amount": 238.0
+      },
+      {
+        "description": "Delivery",
+        "quantity": 1.0,
+        "unit_price": 45.0,
+        "amount": 45.0
+      }
+    ],
+    "subtotal": 1042.0,
+    "tax": 52.1,
+    "total": 1094.1
+  },
+  "checks_failed": [],
+  "citations": {
+    "vendor": [
+      {
+        "content": "Northwind Print Supply",
+        "bbox": {
+          "left": 0.0749,
+          "top": 0.0552,
+          "width": 0.3595,
+          "height": 0.0218,
+          "page": 1
+        },
+        "confidence": "low",
+        "score": 0.6
+      }
+    ],
+    "customer": [
+      {
+        "content": "Juniper Bakery LLC",
+        "bbox": {
+          "left": 0.0731,
+          "top": 0.1843,
+          "width": 0.1577,
+          "height": 0.012,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "invoice_number": [
+      {
+        "content": "INV-2041",
+        "bbox": {
+          "left": 0.7952,
+          "top": 0.0902,
+          "width": 0.0701,
+          "height": 0.0094,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "invoice_date": [
+      {
+        "content": "2026-03-01",
+        "bbox": {
+          "left": 0.7444,
+          "top": 0.1094,
+          "width": 0.0888,
+          "height": 0.0094,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "due_date": [
+      {
+        "content": "2026-03-31",
+        "bbox": {
+          "left": 0.7396,
+          "top": 0.1287,
+          "width": 0.0882,
+          "height": 0.0094,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "currency": [
+      {
+        "content": "USD",
+        "bbox": {
+          "left": 0.6894,
+          "top": 0.4592,
+          "width": 0.0489,
+          "height": 0.012,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[0].description": [
+      {
+        "content": "A4 paper, 80 gsm, box of 5 reams",
+        "bbox": {
+          "left": 0.0846,
+          "top": 0.2899,
+          "width": 0.2532,
+          "height": 0.0145,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[0].quantity": [
+      {
+        "content": "12",
+        "bbox": {
+          "left": 0.5456,
+          "top": 0.2916,
+          "width": 0.0169,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[0].unit_price": [
+      {
+        "content": "38.50",
+        "bbox": {
+          "left": 0.6538,
+          "top": 0.2916,
+          "width": 0.0411,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[0].amount": [
+      {
+        "content": "462.00",
+        "bbox": {
+          "left": 0.8042,
+          "top": 0.2916,
+          "width": 0.0508,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[1].description": [
+      {
+        "content": "Toner cartridge, black, TN-760",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3189,
+          "width": 0.2266,
+          "height": 0.0111,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[1].quantity": [
+      {
+        "content": "4",
+        "bbox": {
+          "left": 0.5444,
+          "top": 0.3189,
+          "width": 0.0085,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "line_items[1].unit_price": [
+      {
+        "content": "74.25",
+        "bbox": {
+          "left": 0.6538,
+          "top": 0.3189,
+          "width": 0.0411,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[1].amount": [
+      {
+        "content": "297.00",
+        "bbox": {
+          "left": 0.8048,
+          "top": 0.3189,
+          "width": 0.0502,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[2].description": [
+      {
+        "content": "Thermal labels 4x6, roll of 500",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3463,
+          "width": 0.226,
+          "height": 0.0107,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[2].quantity": [
+      {
+        "content": "20",
+        "bbox": {
+          "left": 0.5444,
+          "top": 0.3463,
+          "width": 0.0181,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[2].unit_price": [
+      {
+        "content": "11.90",
+        "bbox": {
+          "left": 0.655,
+          "top": 0.3463,
+          "width": 0.0381,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[2].amount": [
+      {
+        "content": "238.00",
+        "bbox": {
+          "left": 0.8048,
+          "top": 0.3463,
+          "width": 0.0502,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[3].description": [
+      {
+        "content": "Delivery",
+        "bbox": {
+          "left": 0.0858,
+          "top": 0.372,
+          "width": 0.0598,
+          "height": 0.0145,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "line_items[3].quantity": [
+      {
+        "content": "1",
+        "bbox": {
+          "left": 0.5456,
+          "top": 0.3737,
+          "width": 0.0048,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "line_items[3].unit_price": [
+      {
+        "content": "45.00",
+        "bbox": {
+          "left": 0.6532,
+          "top": 0.3737,
+          "width": 0.0417,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "line_items[3].amount": [
+      {
+        "content": "45.00",
+        "bbox": {
+          "left": 0.6532,
+          "top": 0.3737,
+          "width": 0.0417,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "subtotal": [
+      {
+        "content": "1,042.00",
+        "bbox": {
+          "left": 0.806,
+          "top": 0.4113,
+          "width": 0.0677,
+          "height": 0.0111,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "tax": [
+      {
+        "content": "52.10",
+        "bbox": {
+          "left": 0.8048,
+          "top": 0.4352,
+          "width": 0.0435,
+          "height": 0.0094,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "total": [
+      {
+        "content": "1,094.10",
+        "bbox": {
+          "left": 0.8054,
+          "top": 0.4592,
+          "width": 0.0683,
+          "height": 0.0115,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ]
+  },
+  "warnings": [],
+  "cost_usd": 0.004579,
+  "seconds": 27.6
+}
