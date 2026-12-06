@@ -80,4 +80,8 @@ whatever your invoices have and run it again. More on extraction:
 
 The sample invoice is made up (`make_sample.py` draws it). No real company.
 
+Related: [bank statement to CSV](https://github.com/arpitpatel25/bank-statement-to-csv),
+[insurance claim form to JSON](https://github.com/arpitpatel25/insurance-claim-form-to-json) (handwriting and ticked boxes),
+[contract key terms with a source for every value](https://gist.github.com/arpitpatel25/ea5f0051aaced483a62077cf681797c6).
+
 Apache-2.0.
